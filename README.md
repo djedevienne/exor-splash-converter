@@ -1,3 +1,5 @@
+<img src="logo.svg" width="64" alt="">
+
 # EXOR Splash Converter
 
 Outil web qui convertit une image en fichier de démarrage (*splash screen*) pour pupitres EXOR.
@@ -29,3 +31,5 @@ Le dépôt peut être servi directement : dans **Settings → Pages**, choisir l
 ---
 
 Développé par JJ.
+
+*Outil indépendant, non affilié à EXOR International. EXOR est une marque de son propriétaire.*
