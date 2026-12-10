@@ -30,6 +30,6 @@ Le dépôt peut être servi directement : dans **Settings → Pages**, choisir l
 
 ---
 
-Développé par JJ.
+Développé par [JJ](https://github.com/djedevienne).
 
 *Outil indépendant, non affilié à EXOR International. EXOR est une marque de son propriétaire.*
