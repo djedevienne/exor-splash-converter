@@ -15,6 +15,8 @@ Dépose une image, elle est redimensionnée en **430 × 207 px**, encodée en **
 
 ## Utilisation
 
+**[Télécharger la dernière version](https://github.com/djedevienne/exor-splash-converter/releases/latest)** : un seul fichier HTML, sans installation.
+
 Ouvre `index.html` dans un navigateur récent (Chrome ou Edge recommandés).
 Dans ces navigateurs, les deux fichiers (`splash.bin` et `splash.bin.md5`) sont téléchargés
 directement, avec la possibilité de choisir le dossier d'export.
